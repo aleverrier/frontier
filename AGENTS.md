@@ -24,6 +24,11 @@ python setup.py build_ext --inplace
 
 ## Validation
 
+Select checks for the affected component. Rebuild native code when it changes;
+regenerate affected plots when their data or renderer changes. Documentation-only
+edits need document/link validation. Use the full suite below for releases or
+broad compatibility changes.
+
 ```bash
 python setup.py build_ext --inplace
 python -m pytest -q
@@ -72,7 +77,7 @@ promise Windows/MSVC support unless it has been explicitly ported and tested.
 ## Before Committing
 
 - Rebuild the native extension if decoder or binding code changed.
-- Run the validation commands above.
+- Run the relevant validation commands above; use the full suite for release or broad compatibility changes.
 - Update `README.md`, `docs/FILE_SCOPE.md`, `docs/WORKLOG.md`, and
   `docs/WORKLOG.tex` when behavior, scope, or files change.
 - Update `paper/plots/manifest.csv`, `paper/plots/data/MANIFEST.md`, and

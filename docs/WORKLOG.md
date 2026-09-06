@@ -628,3 +628,7 @@
 - Replaced the old large progressive helper with `tools/frontier_progressive.py`, which contains only the frontier column/layout/order helpers required by the public decoder and DEM loader.
 - Removed an obsolete sample-row option that only applied to the deleted external constructor path.
 - Cleaned docs and worklogs to avoid exact local temporary clone paths while keeping the reproducibility commands and validation notes useful.
+
+## Instruction cleanup — 2026-09-06
+
+Applied the approved instruction audit: clarified authorized execution, budget/cancellation handling and verification scope where applicable. Scientific definitions, provenance requirements and repository publication policy are preserved. Specialized better-beam guidance is linked from its root instructions. No scientific simulation or result changed. Validation: reviewed instruction diffs and reference targets; retained unrelated edits. The cross-project change record and portable patches are in the `test` repository at `docs/audits/2026-09-06-instruction-cleanup/`.
