@@ -1,5 +1,8 @@
 # Frontier decoder card
 
+> [!IMPORTANT]
+> **Successor available:** For practical qLDPC decoding and benchmarking (Stim circuits, DEMs, Sinter), use **[`guided-frontier`](https://gitlab.inria.fr/leverrie/guided-frontier)** ([arXiv:2612.15295](https://arxiv.org/abs/2612.15295), `AGPL-3.0-only`), which extends Frontier with Stage-1 BP gating, two-way $X/Z$ conditioning, and BP-informed block lookahead for substantially better accuracy and speed out of the box. This card describes the original unguided Frontier reference release ([arXiv:2606.20513](https://arxiv.org/abs/2606.20513), `Apache-2.0`).
+
 ## One-sentence description
 
 Frontier is a pruned ordered dynamic-programming decoder for quantum LDPC codes that approximates logical maximum-likelihood decoding by merging equivalent boundary states before pruning.

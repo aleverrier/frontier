@@ -1,5 +1,17 @@
 # Frontier decoder for quantum LDPC codes
 
+> [!IMPORTANT]
+> **Looking to install or benchmark the Frontier decoder? Use [`guided-frontier`](https://gitlab.inria.fr/leverrie/guided-frontier) instead.**
+>
+> **Guided Frontier** ([arXiv:2612.15295](https://arxiv.org/abs/2612.15295); code: <https://gitlab.inria.fr/leverrie/guided-frontier>; data & figures: <https://gitlab.inria.fr/leverrie/guided-frontier-repro>) is the newer, faster, and substantially more accurate successor to this repository. It keeps Frontier's exact coset-mass dynamic programming while adding a fast Stage-1 BP gate, two-way $X/Z$ cross-sector conditioning, and BP-informed block lookahead for pruning—out of the box, deterministic, with zero OSD and direct `stim.Circuit`, DEM, and Sinter support.
+>
+> - **Install the successor (`guided-frontier`, `AGPL-3.0-only`):**
+>   ```bash
+>   git clone https://gitlab.inria.fr/leverrie/guided-frontier.git
+>   cd guided-frontier && pip install -e .
+>   ```
+> - **License & scope note:** `guided-frontier` is released under **`AGPL-3.0-only`** (Inria), whereas this repository (`frontier`) remains the frozen **`Apache-2.0`** reference implementation for the original unguided Frontier paper ([arXiv:2606.20513](https://arxiv.org/abs/2606.20513)). Stay on this repository only if you are reproducing `arXiv:2606.20513` or specifically require `Apache-2.0` licensing.
+
 Frontier is a pruned dynamic-programming decoder for sparse quantum decoding
 problems, including quantum LDPC parity-check matrices and
 detector-error-model matrices. This Frontier decoder approximates logical
